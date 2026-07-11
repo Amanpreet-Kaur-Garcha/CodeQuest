@@ -346,106 +346,80 @@ The application starts with the main menu.
 
 ## 🔐 Login Menu
 
-```md
 ![Login Menu](screenshots/image.png)
-```
 
 ---
 
 ## 👨‍💼 Admin Dashboard
 
-```md
 ![Admin Dashboard](screenshots/image-1.png)
-```
 
 ---
 
 ## ➕ Add Problem
 
-```md
 ![Add Problem Image 1](screenshots/image-2.png)
 ![Add Problem Image 2](screenshots/image-3.png)
-```
 
 ---
 
 ## 📋 View Problems
 
-```md
 ![View Problems](screenshots/image-4.png)
-```
 
 ---
 
 ## 👨‍🎓 Student Dashboard
 
-```md
 ![Student Dashboard](screenshots/image-5.png)
-```
 
 ---
 
 ## 💻 Submit Solution
 
-```md
 ![Submit Solution](screenshots/image-6.png)
-```
 
 ---
 
 ## 📑 My Submissions
 
-```md
 ![My Submissions](screenshots/image-7.png)
-```
 
 ---
 
 ## 📈 Progress
 
-```md
 ![Progress](screenshots/image-8.png)
-```
 
 ---
 
 ## 🗃️ Users Table
 
-```md
 ![Users Table](screenshots/image-9.png)
-```
 
 ---
 
 ## 📚 Topics Table
 
-```md
 ![Topics Table](screenshots/image-10.png)
-```
 
 ---
 
 ## 📝 Problems Table
 
-```md
 ![Problems Table](screenshots/image-11.png)
-```
 
 ---
 
 ## 📬 Submissions Table
 
-```md
 ![Submissions Table](screenshots/image-12.png)
-```
 
 ---
 
 ## 📊 Progress Table
 
-```md
 ![Progress Table](screenshots/image-13.png)
-```
 
 ---
 
