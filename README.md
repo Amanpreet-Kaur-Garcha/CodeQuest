@@ -347,7 +347,7 @@ The application starts with the main menu.
 ## 🔐 Login Menu
 
 ```md
-![Login Menu](image.png)
+![Login Menu](/screenshots/image.png)
 ```
 
 ---
@@ -355,7 +355,7 @@ The application starts with the main menu.
 ## 👨‍💼 Admin Dashboard
 
 ```md
-![Admin Dashboard](image-1.png)
+![Admin Dashboard](/screenshots/image-1.png)
 ```
 
 ---
@@ -363,8 +363,8 @@ The application starts with the main menu.
 ## ➕ Add Problem
 
 ```md
-![Add Problem Image 1](image-2.png)
-![Add Problem Image 2](image-3.png)
+![Add Problem Image 1](/screenshots/image-2.png)
+![Add Problem Image 2](/screenshots/image-3.png)
 ```
 
 ---
@@ -372,7 +372,7 @@ The application starts with the main menu.
 ## 📋 View Problems
 
 ```md
-![View Problems](image-4.png)
+![View Problems](/screenshots/image-4.png)
 ```
 
 ---
@@ -380,7 +380,7 @@ The application starts with the main menu.
 ## 👨‍🎓 Student Dashboard
 
 ```md
-![Student Dashboard](image-5.png)
+![Student Dashboard](/screenshots/image-5.png)
 ```
 
 ---
@@ -388,7 +388,7 @@ The application starts with the main menu.
 ## 💻 Submit Solution
 
 ```md
-![Submit Solution](image-6.png)
+![Submit Solution](/screenshots/image-6.png)
 ```
 
 ---
@@ -396,7 +396,7 @@ The application starts with the main menu.
 ## 📑 My Submissions
 
 ```md
-![My Submissions](image-7.png)
+![My Submissions](/screenshots/image-7.png)
 ```
 
 ---
@@ -404,7 +404,7 @@ The application starts with the main menu.
 ## 📈 Progress
 
 ```md
-![Progress](image-8.png)
+![Progress](/screenshots/image-8.png)
 ```
 
 ---
@@ -412,7 +412,7 @@ The application starts with the main menu.
 ## 🗃️ Users Table
 
 ```md
-![Users Table](image-9.png)
+![Users Table](/screenshots/image-9.png)
 ```
 
 ---
@@ -420,7 +420,7 @@ The application starts with the main menu.
 ## 📚 Topics Table
 
 ```md
-![Topics Table](image-10.png)
+![Topics Table](/screenshots/image-10.png)
 ```
 
 ---
@@ -428,7 +428,7 @@ The application starts with the main menu.
 ## 📝 Problems Table
 
 ```md
-![Problems Table](image-11.png)
+![Problems Table](/screenshots/image-11.png)
 ```
 
 ---
@@ -436,7 +436,7 @@ The application starts with the main menu.
 ## 📬 Submissions Table
 
 ```md
-![Submissions Table](image-12.png)
+![Submissions Table](/screenshots/image-12.png)
 ```
 
 ---
@@ -444,7 +444,7 @@ The application starts with the main menu.
 ## 📊 Progress Table
 
 ```md
-![Progress Table](image-13.png)
+![Progress Table](/screenshots/image-13.png)
 ```
 
 ---
